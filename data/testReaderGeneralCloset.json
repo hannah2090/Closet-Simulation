@@ -1,0 +1,30 @@
+{
+    "some Items": [
+        {
+        "color": "white",
+        "material": "cotton",
+        "favorite?": 6,
+        "name": "1D shirt",
+        "season": "summer",
+        "type": "t-shirt"
+        }
+    ],
+    "all Items": [
+        {
+            "color": "black",
+            "material": "cotton",
+            "favorite?": 8,
+            "name": "metallica shirt",
+            "season": "summer",
+            "type": "t-shirt"
+        },
+        {
+            "color": "white",
+            "material": "cotton",
+            "favorite?": 6,
+            "name": "1D shirt",
+            "season": "summer",
+            "type": "t-shirt"
+        }
+    ]
+}

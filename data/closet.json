@@ -1,0 +1,11 @@
+{
+    "some Items": [],
+    "all Items": [{
+        "color": "",
+        "material": "",
+        "favorite?": 10,
+        "name": "cargo pants",
+        "season": "",
+        "type": ""
+    }]
+}
